@@ -1,0 +1,21 @@
+# Everything runs locally through Ollama. No API keys anywhere.
+ollama_url: http://localhost:11434
+
+models:
+  embed: bge-m3          # same model that built data/chunks.joblib
+  generator: llama3.2:3b # fits fully in 6 GB VRAM
+  judge: qwen2.5:3b      # different family from the generator; pulled in phase 3
+
+generation:
+  temperature: 0
+  seed: 42
+  num_predict: 400       # max answer tokens
+  num_ctx: 4096
+
+retrieval:
+  top_k: 5
+
+paths:
+  chunks: data/chunks.joblib
+  transcripts: data/transcripts
+  runs: runs

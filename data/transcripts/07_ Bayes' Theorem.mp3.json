@@ -1,0 +1,733 @@
+{
+    "chunks": [
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 0.0,
+            "end": 4.0,
+            "text": " Alright guys now we will learn about Bayes theorem"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 4.0,
+            "end": 6.0,
+            "text": " What is Bayes theorem and why do we even care"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 6.0,
+            "end": 10.0,
+            "text": " Here you can see that Bayes theorem is written like this"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 10.0,
+            "end": 12.0,
+            "text": " To write Bayes theorem you can say that"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 12.0,
+            "end": 20.0,
+            "text": " Pa by b is equal to Pb by a into Pa divided by Pb"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 20.0,
+            "end": 22.0,
+            "text": " Now you will say that I already knew this"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 22.0,
+            "end": 24.0,
+            "text": " And this is Bayes theorem"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 24.0,
+            "end": 32.0,
+            "text": " To prove this, Pa by b is equal to Pa intersection b by Pb"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 32.0,
+            "end": 34.0,
+            "text": " We all know this"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 34.0,
+            "end": 40.0,
+            "text": " And Pb by a is equal to Pa intersection b"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 40.0,
+            "end": 42.0,
+            "text": " I will write it like this"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 42.0,
+            "end": 44.0,
+            "text": " Divided by Pa"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 44.0,
+            "end": 48.0,
+            "text": " You can derive the above equation from these two equations"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 48.0,
+            "end": 50.0,
+            "text": " It is very simple"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 50.0,
+            "end": 52.0,
+            "text": " You can do it if you know a little bit"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 52.0,
+            "end": 54.0,
+            "text": " So here you can see that"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 54.0,
+            "end": 56.0,
+            "text": " Bayes theorem is written like this"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 56.0,
+            "end": 58.0,
+            "text": " Pa by b is the probability of event a occurring"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 58.0,
+            "end": 60.0,
+            "text": " Given that event b has already occurred"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 60.0,
+            "end": 64.0,
+            "text": " Pb by a is equal to Pb by b given that event a has already occurred"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 64.0,
+            "end": 68.0,
+            "text": " And P is the prior probability of event a"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 68.0,
+            "end": 70.0,
+            "text": " So this is a very simple thing"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 70.0,
+            "end": 72.0,
+            "text": " This is called Bayes theorem"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 72.0,
+            "end": 74.0,
+            "text": " Why do we use it?"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 74.0,
+            "end": 76.0,
+            "text": " It helps in flipping the probability"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 76.0,
+            "end": 80.0,
+            "text": " If you are given b given a, then you can easily find out a given b"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 80.0,
+            "end": 82.0,
+            "text": " So here it is written"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 82.0,
+            "end": 86.0,
+            "text": " Pa intersection b divided by Pb"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 86.0,
+            "end": 88.0,
+            "text": " This is written"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 88.0,
+            "end": 90.0,
+            "text": " And here it is written"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 90.0,
+            "end": 94.0,
+            "text": " Pa intersection b divided by Pa"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 94.0,
+            "end": 96.0,
+            "text": " And here"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 96.0,
+            "end": 100.0,
+            "text": " The proof I showed you is written"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 100.0,
+            "end": 102.0,
+            "text": " As simple as that"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 102.0,
+            "end": 104.0,
+            "text": " And this is the Bayes theorem"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 104.0,
+            "end": 106.0,
+            "text": " Now we will see an example of this"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 106.0,
+            "end": 108.0,
+            "text": " And we have to understand this very carefully"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 108.0,
+            "end": 110.0,
+            "text": " Bayes theorem will explain very well"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 110.0,
+            "end": 112.0,
+            "text": " What happens, why it happens, how it happens"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 112.0,
+            "end": 114.0,
+            "text": " And why do we even care"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 114.0,
+            "end": 116.0,
+            "text": " Assume that there is a disease"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 116.0,
+            "end": 118.0,
+            "text": " Which affects 1% of the population"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 118.0,
+            "end": 120.0,
+            "text": " There is a disease which affects 1% of the population"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 120.0,
+            "end": 124.0,
+            "text": " A test for a disease has the following characteristics"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 124.0,
+            "end": 126.0,
+            "text": " If a person has a disease"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 126.0,
+            "end": 130.0,
+            "text": " The test is positive 99% of the time"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 130.0,
+            "end": 136.0,
+            "text": " So P positive upon disease is 0.99"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 136.0,
+            "end": 138.0,
+            "text": " Assume that a is a disease"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 138.0,
+            "end": 140.0,
+            "text": " And b is a positive test"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 140.0,
+            "end": 142.0,
+            "text": " So here we have"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 142.0,
+            "end": 144.0,
+            "text": " P divided by a is equal to"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 144.0,
+            "end": 150.0,
+            "text": " P the test is positive"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 150.0,
+            "end": 154.0,
+            "text": " Given that person has a disease is 0.99"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 154.0,
+            "end": 156.0,
+            "text": " I have written this in mathematical terms"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 156.0,
+            "end": 160.0,
+            "text": " Now I will write this in mathematical terms"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 160.0,
+            "end": 162.0,
+            "text": " If a person does not have a disease"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 162.0,
+            "end": 164.0,
+            "text": " We know this"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 164.0,
+            "end": 166.0,
+            "text": " If a person does not have a disease"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 166.0,
+            "end": 170.0,
+            "text": " So here a complement will come"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 170.0,
+            "end": 174.0,
+            "text": " The test is positive 5% of the time"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 174.0,
+            "end": 176.0,
+            "text": " Probability that the test is positive"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 176.0,
+            "end": 182.0,
+            "text": " Means Pb divided by a is equal to 0.05"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 182.0,
+            "end": 184.0,
+            "text": " It's a simple thing"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 184.0,
+            "end": 186.0,
+            "text": " Chance of having the disease"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 186.0,
+            "end": 190.0,
+            "text": " Means Pa is equal to 0.01"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 190.0,
+            "end": 192.0,
+            "text": " I have also written this in mathematical terms"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 192.0,
+            "end": 200.0,
+            "text": " And Pa is equal to 0.99"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 200.0,
+            "end": 202.0,
+            "text": " So we know these four things"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 202.0,
+            "end": 204.0,
+            "text": " And I have written this in mathematical terms"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 204.0,
+            "end": 206.0,
+            "text": " Now we can calculate Pb"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 206.0,
+            "end": 208.0,
+            "text": " Which is equal to"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 208.0,
+            "end": 210.0,
+            "text": " Pb divided by a is equal to Pa"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 210.0,
+            "end": 214.0,
+            "text": " Plus Pb divided by a is equal to Pa"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 214.0,
+            "end": 216.0,
+            "text": " If we calculate this"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 216.0,
+            "end": 218.0,
+            "text": " And add the values"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 218.0,
+            "end": 222.0,
+            "text": " 0.99 multiplied by 0.01"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 222.0,
+            "end": 228.0,
+            "text": " Plus 0.05 multiplied by 0.99"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 228.0,
+            "end": 230.0,
+            "text": " And this will be 0.0594"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 230.0,
+            "end": 234.0,
+            "text": " Means Pb's probability of getting a disease"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 234.0,
+            "end": 238.0,
+            "text": " Will turn out to be 0.0594"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 238.0,
+            "end": 240.0,
+            "text": " Now if I say probability of getting a disease"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 240.0,
+            "end": 242.0,
+            "text": " Given that test was positive"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 242.0,
+            "end": 244.0,
+            "text": " Means if I want to subtract Pa by b"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 244.0,
+            "end": 246.0,
+            "text": " Then what will happen"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 246.0,
+            "end": 248.0,
+            "text": " Pb divided by a is equal to Pa"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 248.0,
+            "end": 250.0,
+            "text": " Divided by Pb"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 250.0,
+            "end": 252.0,
+            "text": " So Pb divided by a is equal to Pa"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 252.0,
+            "end": 254.0,
+            "text": " And Pb divided by a is equal to Pa"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 254.0,
+            "end": 256.0,
+            "text": " And this value will be 0.0099"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 256.0,
+            "end": 258.0,
+            "text": " Divided by Pb"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 258.0,
+            "end": 260.0,
+            "text": " We have 0.0594"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 260.0,
+            "end": 262.0,
+            "text": " And it turns out to be 0.1667"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 262.0,
+            "end": 264.0,
+            "text": " This means"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 264.0,
+            "end": 266.0,
+            "text": " Even though the test is 99% accurate"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 266.0,
+            "end": 268.0,
+            "text": " Probability that a person actually has a disease"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 268.0,
+            "end": 272.0,
+            "text": " Given positive result is only 16.67%"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 272.0,
+            "end": 276.0,
+            "text": " This is because disease is very rare"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " And false positives are significantly affecting the results"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 278.0,
+            "end": 282.0,
+            "text": " So you can draw such conclusions from Bayes' theorem"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 282.0,
+            "end": 284.0,
+            "text": " I hope you understood Bayes' theorem"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " And what is the underlying logic of Bayes' theorem"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 286.0,
+            "end": 288.0,
+            "text": " I hope you are enjoying this course"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 288.0,
+            "end": 290.0,
+            "text": " And you understood Bayes' theorem"
+        },
+        {
+            "number": "07",
+            "title": " Bayes' Theorem",
+            "start": 290.0,
+            "end": 292.0,
+            "text": " See you in the next video"
+        }
+    ],
+    "text": " Alright guys now we will learn about Bayes theorem What is Bayes theorem and why do we even care Here you can see that Bayes theorem is written like this To write Bayes theorem you can say that Pa by b is equal to Pb by a into Pa divided by Pb Now you will say that I already knew this And this is Bayes theorem To prove this, Pa by b is equal to Pa intersection b by Pb We all know this And Pb by a is equal to Pa intersection b I will write it like this Divided by Pa You can derive the above equation from these two equations It is very simple You can do it if you know a little bit So here you can see that Bayes theorem is written like this Pa by b is the probability of event a occurring Given that event b has already occurred Pb by a is equal to Pb by b given that event a has already occurred And P is the prior probability of event a So this is a very simple thing This is called Bayes theorem Why do we use it? It helps in flipping the probability If you are given b given a, then you can easily find out a given b So here it is written Pa intersection b divided by Pb This is written And here it is written Pa intersection b divided by Pa And here The proof I showed you is written As simple as that And this is the Bayes theorem Now we will see an example of this And we have to understand this very carefully Bayes theorem will explain very well What happens, why it happens, how it happens And why do we even care Assume that there is a disease Which affects 1% of the population There is a disease which affects 1% of the population A test for a disease has the following characteristics If a person has a disease The test is positive 99% of the time So P positive upon disease is 0.99 Assume that a is a disease And b is a positive test So here we have P divided by a is equal to P the test is positive Given that person has a disease is 0.99 I have written this in mathematical terms Now I will write this in mathematical terms If a person does not have a disease We know this If a person does not have a disease So here a complement will come The test is positive 5% of the time Probability that the test is positive Means Pb divided by a is equal to 0.05 It's a simple thing Chance of having the disease Means Pa is equal to 0.01 I have also written this in mathematical terms And Pa is equal to 0.99 So we know these four things And I have written this in mathematical terms Now we can calculate Pb Which is equal to Pb divided by a is equal to Pa Plus Pb divided by a is equal to Pa If we calculate this And add the values 0.99 multiplied by 0.01 Plus 0.05 multiplied by 0.99 And this will be 0.0594 Means Pb's probability of getting a disease Will turn out to be 0.0594 Now if I say probability of getting a disease Given that test was positive Means if I want to subtract Pa by b Then what will happen Pb divided by a is equal to Pa Divided by Pb So Pb divided by a is equal to Pa And Pb divided by a is equal to Pa And this value will be 0.0099 Divided by Pb We have 0.0594 And it turns out to be 0.1667 This means Even though the test is 99% accurate Probability that a person actually has a disease Given positive result is only 16.67% This is because disease is very rare And false positives are significantly affecting the results So you can draw such conclusions from Bayes' theorem I hope you understood Bayes' theorem And what is the underlying logic of Bayes' theorem I hope you are enjoying this course And you understood Bayes' theorem See you in the next video"
+}

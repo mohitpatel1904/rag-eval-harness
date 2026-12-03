@@ -1,0 +1,1237 @@
+{
+    "chunks": [
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 0.0,
+            "end": 7.5200000000000005,
+            "text": " Alright guys so in today's video we will see types of experiments in probability"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 7.5200000000000005,
+            "end": 14.56,
+            "text": " So I will not waste your time and I will come straight to my iPad where I will teach you using a pen and a paper"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 14.56,
+            "end": 15.6,
+            "text": " Digital paper"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 15.6,
+            "end": 19.76,
+            "text": " So here we will see what are the types of experiments in probability theory"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 19.76,
+            "end": 22.080000000000002,
+            "text": " So we have two types of experiments"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 22.080000000000002,
+            "end": 24.080000000000002,
+            "text": " One is deterministic experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 24.080000000000002,
+            "end": 26.72,
+            "text": " And we are talking about probability"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 26.72,
+            "end": 28.72,
+            "text": " Deterministic experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 28.72,
+            "end": 30.72,
+            "text": " And the other one is probabilistic experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 30.72,
+            "end": 32.72,
+            "text": " Now let's understand what are these two"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 32.72,
+            "end": 37.6,
+            "text": " So deterministic experiment means that we know 100% about what we are going to do"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 37.6,
+            "end": 41.6,
+            "text": " For example if I ask you what did you eat this morning"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 41.6,
+            "end": 45.120000000000005,
+            "text": " If you are fine then you will tell me what did you eat this morning"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 45.120000000000005,
+            "end": 48.480000000000004,
+            "text": " So you will tell me exactly what you ate and that's it"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 48.480000000000004,
+            "end": 52.96,
+            "text": " At the same time if I tell you that I put a cloth in water will it get wet or not"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 52.96,
+            "end": 55.36,
+            "text": " It will get wet, this is a deterministic experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 55.36,
+            "end": 59.12,
+            "text": " And you know what will happen with 100% probability"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 59.12,
+            "end": 64.16,
+            "text": " So in deterministic experiment we know 100% about what is going to happen"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 64.16,
+            "end": 66.16,
+            "text": " Then comes probabilistic experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 66.16,
+            "end": 70.24,
+            "text": " In probabilistic experiment we don't know 100% about what is going to happen"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 70.24,
+            "end": 73.92,
+            "text": " In probability theory we mostly talk about probabilistic experiments"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 73.92,
+            "end": 79.03999999999999,
+            "text": " Probabilistic experiments are also called random experiments"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 79.03999999999999,
+            "end": 81.6,
+            "text": " So I will write here also called random experiments"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 81.6,
+            "end": 83.6,
+            "text": " Random Experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 83.83999999999999,
+            "end": 85.83999999999999,
+            "text": " Probabilistic experiment is also called random experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 85.83999999999999,
+            "end": 88.8,
+            "text": " Whenever you hear probabilistic experiment or random experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 88.8,
+            "end": 90.8,
+            "text": " We are talking about the same thing"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 90.8,
+            "end": 92.8,
+            "text": " Now we will talk about sample space"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 92.8,
+            "end": 96.8,
+            "text": " So we will talk about sample space"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 96.8,
+            "end": 98.8,
+            "text": " Now what is the meaning of sample space"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 98.8,
+            "end": 100.8,
+            "text": " Sample space is set of all possible outcomes of an experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 100.8,
+            "end": 105.19999999999999,
+            "text": " So I will write here set of all possible outcomes of an experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 105.19999999999999,
+            "end": 107.19999999999999,
+            "text": " Now let's see some examples"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 107.19999999999999,
+            "end": 109.19999999999999,
+            "text": " Suppose you flip a coin"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 109.19999999999999,
+            "end": 111.19999999999999,
+            "text": " When you flip a coin"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 111.19999999999999,
+            "end": 113.19999999999999,
+            "text": " Either head or tail will come"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 113.2,
+            "end": 115.2,
+            "text": " So what will happen in sample space"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 115.2,
+            "end": 117.2,
+            "text": " If I say tossing a coin"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 117.2,
+            "end": 119.2,
+            "text": " You toss a coin"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 119.2,
+            "end": 121.2,
+            "text": " Either head or tail will come"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 121.2,
+            "end": 123.2,
+            "text": " Don't say that coin will stand"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 123.2,
+            "end": 125.2,
+            "text": " Many people say that if it stands then coin will not stand"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 125.2,
+            "end": 127.2,
+            "text": " Flip it and see"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 127.2,
+            "end": 129.2,
+            "text": " You won't be able to stand"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 129.2,
+            "end": 131.2,
+            "text": " Now after this we have a case of rolling a die"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 131.2,
+            "end": 133.2,
+            "text": " This is a very famous case"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 133.2,
+            "end": 135.2,
+            "text": " You rolled a die"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 135.2,
+            "end": 137.2,
+            "text": " Whenever we talk about die"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 137.2,
+            "end": 139.2,
+            "text": " We talk about six sided die"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 139.2,
+            "end": 141.2,
+            "text": " Six sided die means that any face can come from 1 to 6"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 141.2,
+            "end": 143.2,
+            "text": " So how will the sample space set look like"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 143.2,
+            "end": 145.2,
+            "text": " It will look like this"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 145.2,
+            "end": 147.2,
+            "text": " It will have 1, 2, 3, 4, 5, 6"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 147.2,
+            "end": 149.2,
+            "text": " It will have 1, 2, 3, 4, 5, 6"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 149.2,
+            "end": 151.2,
+            "text": " So this is the sample space of rolling a die"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 151.2,
+            "end": 153.2,
+            "text": " So this is the sample space of rolling a die"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 153.2,
+            "end": 155.2,
+            "text": " After this there are some miscellaneous cases"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 155.2,
+            "end": 157.2,
+            "text": " Like tossing two coins"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 157.2,
+            "end": 159.2,
+            "text": " If I say that two coins are being tossed"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 159.2,
+            "end": 161.2,
+            "text": " Then what will happen"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 161.2,
+            "end": 163.2,
+            "text": " Two coins are being tossed"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 163.2,
+            "end": 165.2,
+            "text": " Either head or tail will come"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 165.2,
+            "end": 167.2,
+            "text": " Either tail or head will come"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 167.2,
+            "end": 169.2,
+            "text": " Means in the first one tail will come"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 169.2,
+            "end": 171.2,
+            "text": " So this is the sample space of tossing two coins"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 171.2,
+            "end": 173.2,
+            "text": " So this is the sample space of tossing two coins"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 173.2,
+            "end": 175.2,
+            "text": " Now here in the sample space"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 175.2,
+            "end": 177.2,
+            "text": " We have some general formulas"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 177.2,
+            "end": 179.2,
+            "text": " Now let's talk about some general formulas"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 179.2,
+            "end": 181.2,
+            "text": " It is asked that"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 181.2,
+            "end": 183.2,
+            "text": " If you toss two coins"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 183.2,
+            "end": 185.2,
+            "text": " Then what will be the size of your sample space"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 185.2,
+            "end": 187.2,
+            "text": " So for coins"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 187.2,
+            "end": 189.2,
+            "text": " If you flip the coin n times"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 189.2,
+            "end": 191.2,
+            "text": " If you flip n times"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 191.2,
+            "end": 193.2,
+            "text": " If you toss or flip n times"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 193.2,
+            "end": 195.2,
+            "text": " Then you will have 2 to the power n cases"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 195.2,
+            "end": 197.2,
+            "text": " Why 2 to the power n cases"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 197.2,
+            "end": 199.2,
+            "text": " Because you can choose any of the head or tail"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 199.2,
+            "end": 201.2,
+            "text": " 2 multiplied by 2 multiplied by 2"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 201.2,
+            "end": 203.2,
+            "text": " And after this we have die"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 203.2,
+            "end": 205.2,
+            "text": " For die"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 205.2,
+            "end": 207.2,
+            "text": " What will be the die"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 207.2,
+            "end": 209.2,
+            "text": " If you roll the die n times"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 209.2,
+            "end": 211.2,
+            "text": " Rolling n times"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 211.2,
+            "end": 213.2,
+            "text": " 6 to the power n"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 213.2,
+            "end": 215.2,
+            "text": " Because there are 6 possible cases"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 215.2,
+            "end": 217.2,
+            "text": " So if I ask you"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 217.2,
+            "end": 219.2,
+            "text": " If I ask you a question"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 219.2,
+            "end": 221.2,
+            "text": " How many ways"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 221.2,
+            "end": 223.2,
+            "text": " Can a die be rolled"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 223.2,
+            "end": 225.2,
+            "text": " Can a die be rolled"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 225.2,
+            "end": 227.2,
+            "text": " So it is asked that what is the size of the sample space"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 227.2,
+            "end": 229.2,
+            "text": " So you will have 6 to the power 3"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 229.2,
+            "end": 231.2,
+            "text": " Which is 6 multiplied by 6"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 231.2,
+            "end": 233.2,
+            "text": " 6 which is 36 multiplied by 6"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 233.2,
+            "end": 235.2,
+            "text": " 6 which is equal to 216"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 235.2,
+            "end": 237.2,
+            "text": " So here you will get to see"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 237.2,
+            "end": 239.2,
+            "text": " If you roll a die three times"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 239.2,
+            "end": 241.2,
+            "text": " Now after this I will talk about the special case of cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 241.2,
+            "end": 243.2,
+            "text": " So I will write here"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 243.2,
+            "end": 245.2,
+            "text": " Special case of cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 245.2,
+            "end": 247.2,
+            "text": " So whenever you are told about the deck of cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 247.2,
+            "end": 249.2,
+            "text": " Like I tell you"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 249.2,
+            "end": 251.2,
+            "text": " We have a deck of cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 251.2,
+            "end": 253.2,
+            "text": " The total number of cards is 52"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 253.2,
+            "end": 255.2,
+            "text": " If you have seen the deck of cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 255.2,
+            "end": 257.2,
+            "text": " Then you will know"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 257.2,
+            "end": 259.2,
+            "text": " 52 cards in a deck"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 259.2,
+            "end": 261.2,
+            "text": " What are the types"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 261.2,
+            "end": 263.2,
+            "text": " So I tell you that 26 of these are yours"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 263.2,
+            "end": 265.2,
+            "text": " 26 black cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 265.2,
+            "end": 267.2,
+            "text": " And 26 red cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 267.2,
+            "end": 269.2,
+            "text": " So if I show it like this"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 269.2,
+            "end": 271.2,
+            "text": " So here are 26 red cards and 26 black cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 271.2,
+            "end": 273.2,
+            "text": " And out of 26 red cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 273.2,
+            "end": 275.2,
+            "text": " You have 13 hearts and 13 diamonds"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 275.2,
+            "end": 277.2,
+            "text": " So I write here"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 277.2,
+            "end": 279.2,
+            "text": " 13 are hearts"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 279.2,
+            "end": 281.2,
+            "text": " And 13 are diamonds"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 281.2,
+            "end": 283.2,
+            "text": " Out of black cards you have 13 spades"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 283.2,
+            "end": 285.2,
+            "text": " And 13 are clubs"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 285.2,
+            "end": 287.2,
+            "text": " And 13 are clubs"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 287.2,
+            "end": 289.2,
+            "text": " I will show you by making them"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 289.2,
+            "end": 291.2,
+            "text": " Heart looks like this"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 291.2,
+            "end": 293.2,
+            "text": " Heart looks like this"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 293.2,
+            "end": 295.2,
+            "text": " Diamond is not known to you"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 295.2,
+            "end": 297.2,
+            "text": " Which looks like this"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 297.2,
+            "end": 299.2,
+            "text": " Then after this 13 spades"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 299.2,
+            "end": 301.2,
+            "text": " This is black"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 301.2,
+            "end": 303.2,
+            "text": " Spade looks like a tree"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 303.2,
+            "end": 305.2,
+            "text": " If you have played cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 305.2,
+            "end": 307.2,
+            "text": " I know many people play"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 307.2,
+            "end": 309.2,
+            "text": " And this is the leaf of betel"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 309.2,
+            "end": 311.2,
+            "text": " This looks like this"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 311.2,
+            "end": 313.2,
+            "text": " This is a club"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 313.2,
+            "end": 315.2,
+            "text": " I have not drawn very well"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 315.2,
+            "end": 317.2,
+            "text": " So this is the theory of cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 317.2,
+            "end": 319.2,
+            "text": " Now it is important to understand one thing"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 319.2,
+            "end": 321.2,
+            "text": " These 13 cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 321.2,
+            "end": 323.2,
+            "text": " These are the individual cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 323.2,
+            "end": 325.2,
+            "text": " These are the cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 325.2,
+            "end": 327.2,
+            "text": " Inside this you have"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 327.2,
+            "end": 329.2,
+            "text": " A king"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 329.2,
+            "end": 331.2,
+            "text": " A queen"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 331.2,
+            "end": 333.2,
+            "text": " A jack"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 333.2,
+            "end": 335.2,
+            "text": " These are the 13 cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 335.2,
+            "end": 337.2,
+            "text": " You have 9 cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 337.2,
+            "end": 339.2,
+            "text": " And you have 4 cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 339.2,
+            "end": 341.2,
+            "text": " Now I want to tell you"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 341.2,
+            "end": 343.2,
+            "text": " These are K, Q, J"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 343.2,
+            "end": 345.2,
+            "text": " These are face cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 345.2,
+            "end": 347.2,
+            "text": " King is also a face"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 347.2,
+            "end": 349.2,
+            "text": " If a person is a face"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 349.2,
+            "end": 351.2,
+            "text": " If a queen is a face"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 351.2,
+            "end": 353.2,
+            "text": " And this is not a face card"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 353.2,
+            "end": 355.2,
+            "text": " Whenever we talk about face cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 355.2,
+            "end": 357.2,
+            "text": " We are talking about K, Q, J"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 357.2,
+            "end": 359.2,
+            "text": " Jack, Queen, King, Ace"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 359.2,
+            "end": 361.2,
+            "text": " And these 13 cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 361.2,
+            "end": 363.2,
+            "text": " These are of all kinds"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 363.2,
+            "end": 365.2,
+            "text": " You will have hearts, diamonds"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 365.2,
+            "end": 367.2,
+            "text": " You will have diamonds, spades, clubs"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 367.2,
+            "end": 369.2,
+            "text": " You will have all these cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 369.2,
+            "end": 371.2,
+            "text": " And these 2 to 10 cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 371.2,
+            "end": 373.2,
+            "text": " You will get all these cards"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 373.2,
+            "end": 375.2,
+            "text": " You should know this"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 375.2,
+            "end": 377.2,
+            "text": " So this was the theory of random experiment"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 377.2,
+            "end": 379.2,
+            "text": " In the next video"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 379.2,
+            "end": 381.2,
+            "text": " We will practice something"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 381.2,
+            "end": 383.2,
+            "text": " So that we get a good knowledge of the basic probability theory"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 383.2,
+            "end": 385.2,
+            "text": " What is the favorable outcome"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 385.2,
+            "end": 387.2,
+            "text": " What is the possible outcome"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 387.2,
+            "end": 389.2,
+            "text": " I hope you are enjoying the probability theory"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 389.2,
+            "end": 391.2,
+            "text": " And this entire data science course"
+        },
+        {
+            "number": "02",
+            "title": " Types of Experiments in Probability",
+            "start": 391.2,
+            "end": 393.2,
+            "text": " See you in the next video"
+        }
+    ],
+    "text": " Alright guys so in today's video we will see types of experiments in probability So I will not waste your time and I will come straight to my iPad where I will teach you using a pen and a paper Digital paper So here we will see what are the types of experiments in probability theory So we have two types of experiments One is deterministic experiment And we are talking about probability Deterministic experiment And the other one is probabilistic experiment Now let's understand what are these two So deterministic experiment means that we know 100% about what we are going to do For example if I ask you what did you eat this morning If you are fine then you will tell me what did you eat this morning So you will tell me exactly what you ate and that's it At the same time if I tell you that I put a cloth in water will it get wet or not It will get wet, this is a deterministic experiment And you know what will happen with 100% probability So in deterministic experiment we know 100% about what is going to happen Then comes probabilistic experiment In probabilistic experiment we don't know 100% about what is going to happen In probability theory we mostly talk about probabilistic experiments Probabilistic experiments are also called random experiments So I will write here also called random experiments Random Experiment Probabilistic experiment is also called random experiment Whenever you hear probabilistic experiment or random experiment We are talking about the same thing Now we will talk about sample space So we will talk about sample space Now what is the meaning of sample space Sample space is set of all possible outcomes of an experiment So I will write here set of all possible outcomes of an experiment Now let's see some examples Suppose you flip a coin When you flip a coin Either head or tail will come So what will happen in sample space If I say tossing a coin You toss a coin Either head or tail will come Don't say that coin will stand Many people say that if it stands then coin will not stand Flip it and see You won't be able to stand Now after this we have a case of rolling a die This is a very famous case You rolled a die Whenever we talk about die We talk about six sided die Six sided die means that any face can come from 1 to 6 So how will the sample space set look like It will look like this It will have 1, 2, 3, 4, 5, 6 It will have 1, 2, 3, 4, 5, 6 So this is the sample space of rolling a die So this is the sample space of rolling a die After this there are some miscellaneous cases Like tossing two coins If I say that two coins are being tossed Then what will happen Two coins are being tossed Either head or tail will come Either tail or head will come Means in the first one tail will come So this is the sample space of tossing two coins So this is the sample space of tossing two coins Now here in the sample space We have some general formulas Now let's talk about some general formulas It is asked that If you toss two coins Then what will be the size of your sample space So for coins If you flip the coin n times If you flip n times If you toss or flip n times Then you will have 2 to the power n cases Why 2 to the power n cases Because you can choose any of the head or tail 2 multiplied by 2 multiplied by 2 And after this we have die For die What will be the die If you roll the die n times Rolling n times 6 to the power n Because there are 6 possible cases So if I ask you If I ask you a question How many ways Can a die be rolled Can a die be rolled So it is asked that what is the size of the sample space So you will have 6 to the power 3 Which is 6 multiplied by 6 6 which is 36 multiplied by 6 6 which is equal to 216 So here you will get to see If you roll a die three times Now after this I will talk about the special case of cards So I will write here Special case of cards So whenever you are told about the deck of cards Like I tell you We have a deck of cards The total number of cards is 52 If you have seen the deck of cards Then you will know 52 cards in a deck What are the types So I tell you that 26 of these are yours 26 black cards And 26 red cards So if I show it like this So here are 26 red cards and 26 black cards And out of 26 red cards You have 13 hearts and 13 diamonds So I write here 13 are hearts And 13 are diamonds Out of black cards you have 13 spades And 13 are clubs And 13 are clubs I will show you by making them Heart looks like this Heart looks like this Diamond is not known to you Which looks like this Then after this 13 spades This is black Spade looks like a tree If you have played cards I know many people play And this is the leaf of betel This looks like this This is a club I have not drawn very well So this is the theory of cards Now it is important to understand one thing These 13 cards These are the individual cards These are the cards Inside this you have A king A queen A jack These are the 13 cards You have 9 cards And you have 4 cards Now I want to tell you These are K, Q, J These are face cards King is also a face If a person is a face If a queen is a face And this is not a face card Whenever we talk about face cards We are talking about K, Q, J Jack, Queen, King, Ace And these 13 cards These are of all kinds You will have hearts, diamonds You will have diamonds, spades, clubs You will have all these cards And these 2 to 10 cards You will get all these cards You should know this So this was the theory of random experiment In the next video We will practice something So that we get a good knowledge of the basic probability theory What is the favorable outcome What is the possible outcome I hope you are enjoying the probability theory And this entire data science course See you in the next video"
+}
